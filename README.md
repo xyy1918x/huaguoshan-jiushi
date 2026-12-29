@@ -2,10 +2,11 @@
 
 接在今何在的《悟空传》《西游日记》之后，这里收录两部由读者发起、借助 AI 创作的小说。**非今何在原作，也非官方续作。**
 
-| 阅读顺序 | 在线阅读 | 当前稿 | 下载全本 |
-| :--- | :--- | :--- | :--- |
-| 第三部 | [《花果山旧事》](./book.txt) | [第三稿 · v3.0.0](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/v3.0.0) | [EPUB](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/v3.0.0/huaguoshan-jiushi-v3.0.0.epub) · [HTML](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/v3.0.0/huaguoshan-jiushi-v3.0.0.html) · [TXT](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/v3.0.0/huaguoshan-jiushi-v3.0.0.txt) |
-| 第四部 | [《第一万天》](./book4.txt) | [第一稿 · book4-v1.0.0](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/book4-v1.0.0) | [EPUB](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/book4-v1.0.0/diyi-wantian-v1.0.0.epub) · [HTML](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/book4-v1.0.0/diyi-wantian-v1.0.0.html) · [TXT](https://github.com/xyy1918x/huaguoshan-jiushi/releases/download/book4-v1.0.0/diyi-wantian-v1.0.0.txt) |
+| [第三部 · 花果山旧事](./book.txt) | [第四部 · 第一万天](./book4.txt) |
+| :---: | :---: |
+| [<img src="./covers/book3.png" width="246" alt="《花果山旧事》封面：留座 · 水下朱红">](./covers/book3.png) | [<img src="./covers/book4.png" width="246" alt="《第一万天》封面：众生愿 · 写意版">](./covers/book4.png) |
+| [在线阅读](./book.txt) · [第三稿 · book3-v3.0.0](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v3.0.0) | [在线阅读](./book4.txt) · [第一稿 · book4-v1.0.0](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book4-v1.0.0) |
+| [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/book3-v3.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/book3-v3.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/huaguoshan-jiushi-v3.0.0.txt) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/book4-v1.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/book4-v1.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/diyi-wantian-v1.0.0.txt) |
 
 ## 第三部　花果山旧事
 
@@ -36,12 +37,14 @@
 
 ## 阅读与版本
 
-两部按阅读顺序编号，故事在时间上有所交叠，也可以各自独立阅读。EPUB 适合电子书阅读器，HTML 可用浏览器离线阅读，TXT 为 UTF-8 纯文本。
+两部按阅读顺序编号，故事在时间上有所交叠，也可以各自独立阅读。点击封面可看原图，点击书名可在线阅读。
 
-主分支每部只保留最新稿，旧稿和各版下载见[历次发布](https://github.com/xyy1918x/huaguoshan-jiushi/releases)。部次与稿次分开计算：
+上方的 EPUB 和 HTML 均含封面，分别适合电子书阅读器和浏览器离线阅读。TXT 为 UTF-8 纯文本。封面版与同一稿的原版正文一致，不另计稿次。
 
-- **第三部**沿用原有版本号：[初稿](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/v1.0.0) → [修订稿](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/v2.0.0) → [第三稿](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/v3.0.0)。前两稿题为《众生戏》，第三稿起改名《花果山旧事》。[对照第二、三稿](https://github.com/xyy1918x/huaguoshan-jiushi/compare/v2.0.0...v3.0.0)
-- **第四部**从 [第一稿](https://github.com/xyy1918x/huaguoshan-jiushi/releases/tag/book4-v1.0.0) 独立编号，使用 `book4-v` 前缀。每次发布均为全本，不另列分卷试读稿。
+主分支每部只保留最新稿。两部独立编号，旧稿和原版附件见[历次发布](https://github.com/xyy1918x/jinhezaixiyou/releases)。
+
+- **第三部**（`book3-v`）：[初稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v1.0.0) → [修订稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v2.0.0) → [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v3.0.0)。前两稿题为《众生戏》，第三稿起改名《花果山旧事》。[对照第二、三稿](https://github.com/xyy1918x/jinhezaixiyou/compare/book3-v2.0.0...book3-v3.0.0)
+- **第四部**（`book4-v`）：[第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book4-v1.0.0)。每次发布均为全本，不另列分卷试读稿。
 
 ---
 
