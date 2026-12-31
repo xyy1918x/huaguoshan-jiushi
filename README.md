@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- |
 | [c_book3](https://github.com/xyy1918x/jinhezaixiyou/tree/c_book3) | [第三部 · 花果山旧事](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book3/c_book3.txt) | [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v3.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/book3-v3.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/book3-v3.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/huaguoshan-jiushi-v3.0.0.txt) |
 | [c_book4](https://github.com/xyy1918x/jinhezaixiyou/tree/c_book4) | [第四部 · 第一万天](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book4/c_book4.txt) | [第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book4-v1.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/book4-v1.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/book4-v1.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/diyi-wantian-v1.0.0.txt) |
-| [d_book3](https://github.com/xyy1918x/jinhezaixiyou/tree/d_book3) | [第三部 · 东归记](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt) | [第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.txt) |
+| [d_book3](https://github.com/xyy1918x/jinhezaixiyou/tree/d_book3) | [第三部 · 东归记](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt) | [第二稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v2.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v2.0.0/d_book3-v2.0.0.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v2.0.0/d_book3-v2.0.0.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v2.0.0/d_book3-v2.0.0.txt) |
 
 ## C 线 · Codex / ChatGPT
 
@@ -44,15 +44,17 @@
 
 ### 东归记
 
+[<img src="./covers/d_book3.png" width="244" alt="东归记 · 往东">](./covers/d_book3.png)
+
 > 我回到长安那天，城墙上画着四个人。
 >
 > 我仰着头看了半天，才认出最右边那个是我。
 
 长安城里人人都知道孙悟空成了佛。只有从西天回来的和尚说，那只猴子根本没到灵山。
 
-一天夜里，一只小猴子闯进了他的禅房。它叫石头，头上戴着一只会喊疼的金箍。这一回，和尚带着猴子，往东走。
+天还没亮，一只小猴子闯进了他的禅房。它叫石头，头上戴着一只会喊疼的金箍。这一回，和尚带着猴子，往东走。
 
-[从第一回《城墙上的人》读起 →](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt)　三卷三十二回，另附卷四《余音》十篇及跋
+[从第一回《城墙上的人》读起 →](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt)　正文三卷三十二回及《石记·三》，另附卷四《余音》十篇
 
 ## 版本与下载
 
@@ -60,9 +62,9 @@
 
 - **C 线第三部**（`c_book3-v3.0.0`）：[初稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v1.0.0) → [修订稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v2.0.0) → [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v3.0.0)。前两稿题为《众生戏》，第三稿起改名《花果山旧事》。[对照第二、三稿](https://github.com/xyy1918x/jinhezaixiyou/compare/c_book3-v2.0.0...c_book3-v3.0.0)
 - **C 线第四部**（`c_book4-v1.0.0`）：[《第一万天》第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book4-v1.0.0)。
-- **D 线第三部**（`d_book3-v1.0.0`）：[《东归记》第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.0)，按原稿发布，不含封面。
+- **D 线第三部**（`d_book3-v2.0.0`）：[第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.0) → [第一稿校对本](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.1) → [第二稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v2.0.0)。DeepSeek 初稿，ChatGPT 校对、修订。[对照校对本与第二稿](https://github.com/xyy1918x/jinhezaixiyou/compare/d_book3-v1.0.1...d_book3-v2.0.0)
 
-EPUB 适合电子书阅读器，HTML 可离线阅读，TXT 为 UTF-8 纯文本。C 线的 EPUB 和 HTML 已收录封面。旧稿及原版附件见[历次发布](https://github.com/xyy1918x/jinhezaixiyou/releases)。
+EPUB 适合电子书阅读器，HTML 可离线阅读，TXT 为 UTF-8 纯文本。三部作品当前版本的 EPUB 和 HTML 均已收录封面。《东归记》第一稿及校对本保留无封面版。旧稿及原版附件见[历次发布](https://github.com/xyy1918x/jinhezaixiyou/releases)。
 
 ---
 
