@@ -1,14 +1,23 @@
 # 今何在西游系列 · 读者续写
 
-接在今何在的《悟空传》《西游日记》之后，这里收录两部由读者发起、借助 AI 创作的小说。**非今何在原作，也非官方续作。**
+从《悟空传》《西游日记》出发，这里有两条不同的故事线。**《东归记》和《花果山旧事》是两种第三部，任选一部都可以开始。**
 
-| [第三部 · 花果山旧事](./book.txt) | [第四部 · 第一万天](./book4.txt) |
+| 创作分支 | 在线阅读 | 当前稿 | 下载全本 |
+| :--- | :--- | :--- | :--- |
+| [c_book3](https://github.com/xyy1918x/jinhezaixiyou/tree/c_book3) | [第三部 · 花果山旧事](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book3/c_book3.txt) | [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v3.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/book3-v3.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/book3-v3.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book3-v3.0.0/huaguoshan-jiushi-v3.0.0.txt) |
+| [c_book4](https://github.com/xyy1918x/jinhezaixiyou/tree/c_book4) | [第四部 · 第一万天](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book4/c_book4.txt) | [第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book4-v1.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/book4-v1.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/book4-v1.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/c_book4-v1.0.0/diyi-wantian-v1.0.0.txt) |
+| [d_book3](https://github.com/xyy1918x/jinhezaixiyou/tree/d_book3) | [第三部 · 东归记](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt) | [第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.0) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/d_book3-v1.0.0/d_book3-v1.0.0.txt) |
+
+## C 线 · Codex / ChatGPT
+
+建议先读《花果山旧事》，再读《第一万天》。两部在时间上有所交叠，也可以各自独立阅读。
+
+| [第三部 · 花果山旧事](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book3/c_book3.txt) | [第四部 · 第一万天](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book4/c_book4.txt) |
 | :---: | :---: |
-| [<img src="./covers/book3.png" width="246" alt="《花果山旧事》封面：留座 · 水下朱红">](./covers/book3.png) | [<img src="./covers/book4.png" width="246" alt="《第一万天》封面：众生愿 · 写意版">](./covers/book4.png) |
-| [在线阅读](./book.txt) · [第三稿 · book3-v3.0.0](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v3.0.0) | [在线阅读](./book4.txt) · [第一稿 · book4-v1.0.0](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book4-v1.0.0) |
-| [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/book3-v3.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/book3-v3.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book3-v3.0.0/huaguoshan-jiushi-v3.0.0.txt) | [EPUB](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/book4-v1.0.0-cover.epub) · [HTML](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/book4-v1.0.0-cover.html) · [TXT](https://github.com/xyy1918x/jinhezaixiyou/releases/download/book4-v1.0.0/diyi-wantian-v1.0.0.txt) |
+| [<img src="./covers/book3.png" width="236" alt="花果山旧事 · 留座 · 水下朱红">](./covers/book3.png) | [<img src="./covers/book4.png" width="236" alt="第一万天 · 众生愿 · 写意版">](./covers/book4.png) |
+| [从开场读起 →](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book3/c_book3.txt)　六卷三十六折 | [从第一章读起 →](https://github.com/xyy1918x/jinhezaixiyou/blob/c_book4/c_book4.txt)　三卷三十章及尾声 |
 
-## 第三部　花果山旧事
+### 花果山旧事
 
 > “这里有人了。”<br>
 > “在哪儿？”<br>
@@ -21,9 +30,7 @@
 
 有人追了他十几里，只想问一句：“他还说什么了？”
 
-[从开场读起 →](./book.txt)　六卷三十六折
-
-## 第四部　第一万天
+### 第一万天
 
 > 我回到大唐，听说唐僧回来了。<br>
 > 赶紧挤过去看。<br>
@@ -33,19 +40,30 @@
 
 玄奘回到长安，接经使却告诉他：昨日师徒四人便已进了城，一个也不少。玄奘只想问问那只猴子，看上去高不高兴。
 
-[从第一章读起 →](./book4.txt)　三卷三十章及尾声
+## D 线 · DeepSeek
 
-## 阅读与版本
+### 东归记
 
-两部按阅读顺序编号，故事在时间上有所交叠，也可以各自独立阅读。点击封面可看原图，点击书名可在线阅读。
+> 我回到长安那天，城墙上画着四个人。
+>
+> 我仰着头看了半天，才认出最右边那个是我。
 
-上方的 EPUB 和 HTML 均含封面，分别适合电子书阅读器和浏览器离线阅读。TXT 为 UTF-8 纯文本。封面版与同一稿的原版正文一致，不另计稿次。
+长安城里人人都知道孙悟空成了佛。只有从西天回来的和尚说，那只猴子根本没到灵山。
 
-主分支每部只保留最新稿。两部独立编号，旧稿和原版附件见[历次发布](https://github.com/xyy1918x/jinhezaixiyou/releases)。
+一天夜里，一只小猴子闯进了他的禅房。它叫石头，头上戴着一只会喊疼的金箍。这一回，和尚带着猴子，往东走。
 
-- **第三部**（`book3-v`）：[初稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v1.0.0) → [修订稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v2.0.0) → [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book3-v3.0.0)。前两稿题为《众生戏》，第三稿起改名《花果山旧事》。[对照第二、三稿](https://github.com/xyy1918x/jinhezaixiyou/compare/book3-v2.0.0...book3-v3.0.0)
-- **第四部**（`book4-v`）：[第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/book4-v1.0.0)。每次发布均为全本，不另列分卷试读稿。
+[从第一回《城墙上的人》读起 →](https://github.com/xyy1918x/jinhezaixiyou/blob/d_book3/d_book3.txt)　三卷三十二回，另附卷四《余音》十篇及跋
+
+## 版本与下载
+
+主分支只做导读。各书在自己的分支更新，版本号以分支名开头，稿次独立计算。点击分支名查看该书，点击书名阅读正文。
+
+- **C 线第三部**（`c_book3-v3.0.0`）：[初稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v1.0.0) → [修订稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v2.0.0) → [第三稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book3-v3.0.0)。前两稿题为《众生戏》，第三稿起改名《花果山旧事》。[对照第二、三稿](https://github.com/xyy1918x/jinhezaixiyou/compare/c_book3-v2.0.0...c_book3-v3.0.0)
+- **C 线第四部**（`c_book4-v1.0.0`）：[《第一万天》第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/c_book4-v1.0.0)。
+- **D 线第三部**（`d_book3-v1.0.0`）：[《东归记》第一稿](https://github.com/xyy1918x/jinhezaixiyou/releases/tag/d_book3-v1.0.0)，按原稿发布，不含封面。
+
+EPUB 适合电子书阅读器，HTML 可离线阅读，TXT 为 UTF-8 纯文本。C 线的 EPUB 和 HTML 已收录封面。旧稿及原版附件见[历次发布](https://github.com/xyy1918x/jinhezaixiyou/releases)。
 
 ---
 
-本仓库仅公开两部读者续写，供阅读与版本对照，暂未添加开放许可。
+本项目由读者发起，借助 AI 创作。**非今何在原作，也非官方续作。** 仅供阅读与版本对照，暂未添加开放许可。
